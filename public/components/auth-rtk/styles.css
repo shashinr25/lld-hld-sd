@@ -1,0 +1,23 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.login-form-container {
+  width: 350px;
+  height: 300px;
+  border: 1px solid black;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  .form-field {
+    display: flex;
+    flex-direction: row;
+    label {
+      width: 100px;
+    }
+  }
+}

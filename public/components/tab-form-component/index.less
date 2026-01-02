@@ -1,0 +1,50 @@
+body {
+    display: inline;
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: left;
+}
+.tab-form-container {
+    display: flex;
+    gap: 30px;
+    button {
+        background-color: lightskyblue;
+        border: none;
+        padding: 8px 16px;
+        cursor: pointer;
+    }
+    margin-bottom: 20px;
+}
+
+.tab-container {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    min-height: 300px;
+    padding: 20px;
+    .tab-content {
+        display: flex;
+        flex-direction: column;
+        max-width: 400px;
+        gap: 20px;
+    }
+    .form-field {
+        display: flex;
+        gap: 20px;
+        justify-content: flex-start;
+        align-items: center;
+        label {
+            width: 100px;
+        }
+        // display: grid;
+        // grid-template-columns: 100px 1fr; /* label width + input */
+        // gap: 16px;
+        // align-items: center;
+    }
+}
